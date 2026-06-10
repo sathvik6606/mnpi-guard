@@ -1,0 +1,13 @@
+{
+  "name": "mnpi-guard",
+  "private": true,
+  "scripts": {
+    "start": "npm run backend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "backend\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port 8000 --app-dir backend",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
